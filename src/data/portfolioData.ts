@@ -348,7 +348,7 @@ export const portfolioData = {
   animationConfig: {
     totalFrames: 300,
     framePathPrefix: "/frames/ezgif-frame-",
-    frameExtension: ".png",
+    frameExtension: ".webp",
     aspectRatio: 720 / 1280,
     naturalWidth: 720,
     naturalHeight: 1280,
